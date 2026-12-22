@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468" role="img" aria-labelledby="title desc">
+  <title id="title">同一条超时日志，三种可能</title>
+  <desc id="desc">请求可能没有送达、仍在处理，或者已完成但结果丢失。判断能否重试需要新的证据。</desc>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#53657a"/></marker>
+  </defs>
+  <rect width="960" height="468" rx="18" fill="#f6f8fa"/>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#17283c">
+    <text x="36" y="49" text-anchor="start" font-size="28" font-weight="700" fill="#17283c">同一条日志，三种可能</text>
+    <rect x="34" y="78" width="892" height="62" rx="12" fill="#19334a"/>
+    <text x="480" y="118" text-anchor="middle" font-size="23" font-weight="650" fill="#f9fbff">客户端记录    ·    发起请求后 30 秒，仍未收到响应</text>
+    <path d="M480 140V174H176V202" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+    <path d="M480 140V202" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+    <path d="M480 174H784V202" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+    <rect x="34" y="209" width="284" height="184" rx="12" fill="#deebfa"/>
+    <text x="176" y="251" text-anchor="middle" font-size="24" font-weight="700" fill="#19334a">请求没送达</text>
+    <text x="176" y="288" text-anchor="middle" font-size="20" font-weight="550" fill="#17283c">服务商从未受理</text>
+    <text x="176" y="317" text-anchor="middle" font-size="20" font-weight="550" fill="#17283c">尚未计费</text>
+    <text x="176" y="368" text-anchor="middle" font-size="20" font-weight="650" fill="#184e91">确认未受理后可补发</text>
+    <rect x="338" y="209" width="284" height="184" rx="12" fill="#ffebce"/>
+    <text x="480" y="251" text-anchor="middle" font-size="24" font-weight="700" fill="#19334a">任务还在跑</text>
+    <text x="480" y="288" text-anchor="middle" font-size="20" font-weight="550" fill="#17283c">服务商已经开始执行</text>
+    <text x="480" y="317" text-anchor="middle" font-size="20" font-weight="550" fill="#17283c">费用可能正在产生</text>
+    <text x="480" y="368" text-anchor="middle" font-size="20" font-weight="650" fill="#884004">先追踪原任务</text>
+    <rect x="642" y="209" width="284" height="184" rx="12" fill="#f9deda"/>
+    <text x="784" y="251" text-anchor="middle" font-size="24" font-weight="700" fill="#19334a">结果在途中丢失</text>
+    <text x="784" y="288" text-anchor="middle" font-size="20" font-weight="550" fill="#17283c">服务商已经生成报告</text>
+    <text x="784" y="317" text-anchor="middle" font-size="20" font-weight="550" fill="#17283c">已记一笔费用</text>
+    <text x="784" y="368" text-anchor="middle" font-size="20" font-weight="650" fill="#992d23">先找回原结果</text>
+    <text x="480" y="439" text-anchor="middle" font-size="21" font-weight="550" fill="#364e68">只看超时无法区分这三种情况。你还需要哪一条证据？</text>
+  </g>
+</svg>

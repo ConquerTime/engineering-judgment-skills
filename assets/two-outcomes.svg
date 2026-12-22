@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="442" viewBox="0 0 960 442" role="img" aria-labelledby="title desc">
+  <title id="title">一次工程决策，两种收获</title>
+  <desc id="desc">生产工作正常交付。挑一个真实决策陪练，再通过陌生场景考核，把经验带到下一次决策。</desc>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#53657a"/></marker>
+  </defs>
+  <rect width="960" height="442" rx="18" fill="#f6f8fa"/>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#17283c">
+    <text x="36" y="47" text-anchor="start" font-size="28" font-weight="700" fill="#17283c">一次工程决策，两种收获</text>
+    <rect x="34" y="85" width="170" height="98" rx="12" fill="#19334a"/>
+    <text x="119" y="124" text-anchor="middle" font-size="24" font-weight="700" fill="white">真实需求</text>
+    <text x="119" y="157" text-anchor="middle" font-size="19" font-weight="550" fill="#c4e3f7">值得做吗？</text>
+    <path d="M204 134H267" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+    <rect x="274" y="85" width="208" height="98" rx="12" fill="#deeafa"/>
+    <text x="378" y="124" text-anchor="middle" font-size="24" font-weight="700" fill="#174c85">生产</text>
+    <text x="378" y="157" text-anchor="middle" font-size="19" font-weight="550" fill="#235584">实现 · 测试 · 验收</text>
+    <path d="M482 134H712" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+    <rect x="719" y="85" width="207" height="98" rx="12" fill="#d1efe6"/>
+    <text x="822" y="124" text-anchor="middle" font-size="24" font-weight="700" fill="#145649">项目交付</text>
+    <text x="822" y="157" text-anchor="middle" font-size="19" font-weight="550" fill="#145649">用户的问题解决了</text>
+    <path d="M378 183V255" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+    <text x="395" y="226" text-anchor="start" font-size="18" font-weight="500" fill="#53657a">挑一个决定</text>
+    <rect x="274" y="262" width="208" height="98" rx="12" fill="#ffebcd"/>
+    <text x="378" y="301" text-anchor="middle" font-size="24" font-weight="700" fill="#924502">陪练</text>
+    <text x="378" y="334" text-anchor="middle" font-size="19" font-weight="550" fill="#874305">先预测，再看后果</text>
+    <path d="M482 311H506" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+    <rect x="513" y="262" width="175" height="98" rx="12" fill="#ffebcd"/>
+    <text x="600" y="301" text-anchor="middle" font-size="24" font-weight="700" fill="#924502">考核</text>
+    <text x="600" y="334" text-anchor="middle" font-size="19" font-weight="550" fill="#874305">换个场景试试</text>
+    <path d="M688 311H712" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+    <rect x="719" y="262" width="207" height="98" rx="12" fill="#d1efe6"/>
+    <text x="822" y="301" text-anchor="middle" font-size="24" font-weight="700" fill="#145649">个人成长</text>
+    <text x="822" y="334" text-anchor="middle" font-size="19" font-weight="550" fill="#145649">下次能独立判断</text>
+    <path d="M822 360V403H119V190" stroke="#53657a" stroke-width="2.4" fill="none" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+    <text x="136" y="385" text-anchor="start" font-size="18" font-weight="500" fill="#53657a">带回下一次决策</text>
+  </g>
+</svg>
